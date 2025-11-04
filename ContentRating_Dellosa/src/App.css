@@ -1,0 +1,32 @@
+
+:root {
+  --page-bg: #ffffff;
+}
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  background: var(--page-bg);
+  color: #222;
+}
+
+
+.app-page {
+  min-height: 100vh;
+  display: block;
+  background: var(--page-bg);
+}
+
+@media (min-width: 900px) {
+  .app-page {
+    padding-left: 48px;
+    padding-top: 32px;
+  }
+}
+
+@media (max-width: 899px) {
+  .app-page {
+    padding: 18px;
+  }
+}

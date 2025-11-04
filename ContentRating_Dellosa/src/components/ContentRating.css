@@ -1,0 +1,98 @@
+
+.cr-outer {
+  width: 200%;
+  display: flex;
+  justify-content: center;
+  padding: 2.5rem 3rem; 
+  box-sizing: border-box;
+  background: #ffffff;
+}
+
+.cr-card {
+  width: 500px;           
+  background: #fff;
+  border-radius: 6px;
+  padding: 1rem 1.1rem 2.25rem;
+  box-shadow: 0 6px 18px rgba(14, 30, 37, 0.06);
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  color: #222;
+  position: relative;
+}
+
+.cr-article p {
+  margin: 20;
+  font-size: 16px;
+  line-height: 1.45;
+  color: #333;
+  text-align: justify;
+}
+
+.cr-title {
+  margin-top: 18px;
+  text-align: center;
+  margin-bottom: 8px;
+  font-size: 20px;
+  color: #444;
+  font-weight: 600;
+}
+
+.cr-buttons {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  margin-top: 8px;
+}
+
+.cr-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: none;
+  font-size: 14px;
+  cursor: pointer;
+  box-shadow: 0 4px 0 rgba(0,0,0,0.06);
+}
+
+.cr-like,
+.cr-dislike {
+  background: #2b99d9;   /* main blue */
+  color: #fff;
+}
+
+.cr-dislike {
+  background: #2b99d9;
+}
+
+.cr-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(43,153,217,0.14);
+}
+
+/* Count inside parentheses */
+.count {
+  font-weight: 700;
+}
+
+@media (max-width: 420px) {
+  .cr-card {
+    width: calc(100% - 2rem);
+    padding-bottom: 3rem;
+  }
+
+  .cr-outer {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  .cr-buttons {
+    gap: 8px;
+  }
+
+  .cr-btn {
+    padding: 8px 12px;
+    font-size: 13px;
+  }
+}
